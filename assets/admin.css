@@ -1,0 +1,16 @@
+/* Styles for DLM Importar/Exportar admin main page */
+.dlm-aei-dashboard h1 { margin-bottom: 20px; }
+.dlm-aei-cards { display:flex; gap:20px; flex-wrap:wrap; }
+.dlm-aei-card { display:flex; align-items:center; width:48%; text-decoration:none; background:#fff; border:1px solid #e5e5e5; padding:16px; border-radius:6px; color:inherit; }
+.dlm-aei-card:hover { box-shadow:0 4px 12px rgba(0,0,0,0.06); }
+.dlm-aei-card-img { width:96px; height:96px; display:flex; align-items:center; justify-content:center; margin-right:16px; }
+.dlm-aei-card-img img { max-width:100%; max-height:100%; }
+.dlm-aei-card-body h2 { margin:0 0 6px 0; font-size:18px; }
+.dlm-aei-card-body p { margin:0; color:#555; }
+.dlm-aei-footer { margin-top:26px; }
+.dlm-aei-logo { height:95px; height: auto; display: block;}
+.logo-container { display: flex; align-items: center; gap: 15px; font-size: 24px; margin: 0; }
+
+@media (max-width:800px){
+  .dlm-aei-card { width:100%; }
+}
